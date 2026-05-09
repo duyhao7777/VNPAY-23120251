@@ -367,7 +367,6 @@ function topupForm() {
         <div class="carrier-grid mb-4">
           ${carriers.map((c, i) => `
           <div class="carrier-btn ${i === 0 ? 'selected' : ''}" data-carrier="${c.id}" tabindex="0">
-            <span class="carrier-icon">${c.icon}</span>
             <span>${c.label}</span>
           </div>`).join('')}
         </div>
